@@ -1,0 +1,16 @@
+# Individual-level data and outputs are never committed
+DATABASE_ALL/
+output/
+*.xlsx
+*.rds
+*.h5ad
+*.tsv
+*.tsv.gz
+*.csv
+
+# System and editor files
+.DS_Store
+README_files/
+.Rhistory
+.RData
+__pycache__/
