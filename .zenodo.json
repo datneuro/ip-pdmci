@@ -2,16 +2,16 @@
   "title": "Analysis code for \"Immunoproteasome is associated with cognitive impairment in Parkinson's disease\"",
   "upload_type": "software",
   "description": "Analysis code for the manuscript \"Immunoproteasome is associated with cognitive impairment in Parkinson's disease\".",
-  "license": "gpl-3.0-only",
+  "license": "GPL-3.0-only",
   "access_right": "open",
   "keywords": ["Parkinson's disease", "mild cognitive impairment", "immunoproteasome", "PSMB8", "PSMB9", "blood biomarkers", "single-nucleus RNA sequencing"],
   "creators": [
-    {"name": "Nguyen, Huu Dat", "affiliation": "Hallym University", "orcid": "0000-0003-2491-5566"},
-    {"name": "Kwak, In Hee", "affiliation": "Hallym University"},
-    {"name": "Kim, Dongwoo", "affiliation": "Hallym University"},
-    {"name": "Ma, Hyeo-Il", "affiliation": "Hallym University"},
-    {"name": "Choi, Kwangho", "affiliation": "Bredis Healthcare Inc."},
-    {"name": "Hwang, Hyundoo", "affiliation": "Bredis Healthcare Inc."},
-    {"name": "Kim, Young Eun", "affiliation": "Hallym University", "orcid": "0000-0002-7182-6569"}
+    {"name": "Nguyen, Huu Dat", "orcid": "0000-0003-2491-5566", "affiliation": "Laboratory of Parkinson's Disease and Neurodegenerative disease, Hallym Institute for Translational Medicine, Anyang, Republic of Korea; Department of Neurology, Hallym University Sacred Heart Hospital, Hallym University, Anyang, Republic of Korea; Hallym Neurological Institute, Hallym University, Republic of Korea"},
+    {"name": "Kwak, In Hee", "affiliation": "Department of Neurology, Hallym University Sacred Heart Hospital, Hallym University, Anyang, Republic of Korea; Hallym Neurological Institute, Hallym University, Republic of Korea"},
+    {"name": "Kim, Dongwoo", "affiliation": "Department of Nuclear Medicine, Hallym University Sacred Heart Hospital, Hallym University College of Medicine, Anyang, Republic of Korea"},
+    {"name": "Ma, Hyeo-Il", "affiliation": "Department of Neurology, Hallym University Sacred Heart Hospital, Hallym University, Anyang, Republic of Korea; Hallym Neurological Institute, Hallym University, Republic of Korea"},
+    {"name": "Choi, Kwangho", "affiliation": "Bredis Healthcare Inc., Seoul, Republic of Korea"},
+    {"name": "Hwang, Hyundoo", "affiliation": "Bredis Healthcare Inc., Seoul, Republic of Korea"},
+    {"name": "Kim, Young Eun", "orcid": "0000-0002-7182-6569", "affiliation": "Laboratory of Parkinson's Disease and Neurodegenerative disease, Hallym Institute for Translational Medicine, Anyang, Republic of Korea; Department of Neurology, Hallym University Sacred Heart Hospital, Hallym University, Anyang, Republic of Korea; Hallym Neurological Institute, Hallym University, Republic of Korea"}
   ]
 }
