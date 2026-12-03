@@ -2,7 +2,7 @@
 
 # **Immunoproteasome is associated with cognitive impairment in Parkinson’s disease**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24768806.svg)](https://doi.org/10.5281/zenodo.24768806)
 ![Status](https://img.shields.io/badge/Manuscript-submitted-DC267F)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-648FFF)](https://www.gnu.org/licenses/gpl-3.0)
 ![Python](https://img.shields.io/badge/Python-3.13-785EF0?logo=python&logoColor=white)
