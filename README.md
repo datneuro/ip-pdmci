@@ -54,8 +54,7 @@ the analyses will be added in a later release.
 If you use this code, please cite:
 
 > Nguyen HD, Kwak IH, Kim D, Ma H-I, Choi K, Hwang H, Kim YE. Analysis code for “Immunoproteasome is associated with
-> cognitive impairment in Parkinson’s disease”. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
-
+> cognitive impairment in Parkinson’s disease”. Zenodo. https://doi.org/10.5281/zenodo.24768806
 The article citation will be added on publication.
 
 ## License
