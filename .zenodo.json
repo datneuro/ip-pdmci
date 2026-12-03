@@ -1,0 +1,17 @@
+{
+  "title": "Analysis code for \"Immunoproteasome is associated with cognitive impairment in Parkinson's disease\"",
+  "upload_type": "software",
+  "description": "Analysis code for the manuscript \"Immunoproteasome is associated with cognitive impairment in Parkinson's disease\".",
+  "license": "GPL-3.0-only",
+  "access_right": "open",
+  "keywords": ["Parkinson's disease", "mild cognitive impairment", "immunoproteasome", "PSMB8", "PSMB9", "blood biomarkers", "single-nucleus RNA sequencing"],
+  "creators": [
+    {"name": "Nguyen, Huu Dat", "affiliation": "Hallym University", "orcid": "0000-0003-2491-5566"},
+    {"name": "Kwak, In Hee", "affiliation": "Hallym University"},
+    {"name": "Kim, Dongwoo", "affiliation": "Hallym University"},
+    {"name": "Ma, Hyeo-Il", "affiliation": "Hallym University"},
+    {"name": "Choi, Kwangho", "affiliation": "Bredis Healthcare Inc."},
+    {"name": "Hwang, Hyundoo", "affiliation": "Bredis Healthcare Inc."},
+    {"name": "Kim, Young Eun", "affiliation": "Hallym University", "orcid": "0000-0002-7182-6569"}
+  ]
+}
