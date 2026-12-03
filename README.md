@@ -8,12 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3.13-785EF0?logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-4.4-785EF0?logo=r&logoColor=white)
 
-<a href="https://hallym.hallym.or.kr/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hallym_logo_dark.svg">
-    <img src="assets/hallym_logo.svg" alt="Hallym University Medical Center" width="260">
-  </picture>
-</a>
+<a href="https://hallym.hallym.or.kr/"><img src="https://hallym.hallym.or.kr/img/img_logo.png" alt="Hallym University Sacred Heart Hospital" width="237"></a>
 
 <p><em>Analysis code for the manuscript · Parkinson’s disease, cognition and neuroimmunology</em></p>
 
